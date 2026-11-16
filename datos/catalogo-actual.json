@@ -517,6 +517,12 @@
       2.8
     ],
     [
+      "613008725792",
+      "Arizona Mucho Mango 591 ml Bot",
+      "Jugos",
+      2.8
+    ],
+    [
       "613008767372",
       "Arizona Tropical Chillzicle",
       "Jugos",
@@ -4373,6 +4379,12 @@
       "Eva Zumo de Uva Negra 750 Ml",
       "Vinos y Champagne",
       7.7
+    ],
+    [
+      "7411000702680",
+      "Extra Lata 473 ml",
+      "Cervezas Nacionales",
+      2.1
     ],
     [
       "02283801",
@@ -11809,6 +11821,12 @@
       28.6
     ],
     [
+      "AMPMPR00155",
+      "Regia 6P 473 mas 2 Zam Yuca Ch",
+      "Cervezas Nacionales",
+      14.8
+    ],
+    [
       "7411000701829",
       "Regia Lata 12 Pack 16 onz",
       "Cervezas Nacionales",
@@ -15751,8 +15769,8 @@
       0.8
     ]
   ],
-  "total": 2624,
+  "total": 2627,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-11-13T21:21:24.931Z"
+  "downloadedAt": "2026-11-16T23:41:52.975Z"
 }
