@@ -1111,6 +1111,12 @@
       0.75
     ],
     [
+      "081537306063",
+      "Bolita de Queso Señorial 100 g",
+      "Boquitas",
+      1.15
+    ],
+    [
       "748757012067",
       "Bolitas Diana Sabor Pizza 65gr",
       "Boquitas",
@@ -1265,6 +1271,12 @@
       "Burrito de desayuno",
       "Matahambrita",
       2.99
+    ],
+    [
+      "AMPMAS00135",
+      "Burrito de desayuno",
+      "Matahambrita",
+      3.65
     ],
     [
       "AMPMAS00096",
@@ -4379,6 +4391,12 @@
       "Eva Zumo de Uva Negra 750 Ml",
       "Vinos y Champagne",
       7.7
+    ],
+    [
+      "7411000702697",
+      "Extra 6 Pack Lata 473 ml",
+      "Cervezas Nacionales",
+      12.5
     ],
     [
       "7411000702680",
@@ -13855,6 +13873,12 @@
       2.05
     ],
     [
+      "081537305363",
+      "Tortillita Señorial 100 gramos",
+      "Boquitas",
+      1.05
+    ],
+    [
       "7702007030242",
       "Tosh Almendra Und",
       "Barras Nutritivas",
@@ -15769,8 +15793,8 @@
       0.8
     ]
   ],
-  "total": 2627,
+  "total": 2631,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-11-16T23:41:52.975Z"
+  "downloadedAt": "2026-11-20T22:12:06.195Z"
 }
