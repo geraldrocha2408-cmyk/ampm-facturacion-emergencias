@@ -4393,6 +4393,12 @@
       7.7
     ],
     [
+      "7411000702666",
+      "Extra 6 Pack Lata 355 ml",
+      "Cervezas Nacionales",
+      9.85
+    ],
+    [
       "7411000702697",
       "Extra 6 Pack Lata 473 ml",
       "Cervezas Nacionales",
@@ -15793,8 +15799,8 @@
       0.8
     ]
   ],
-  "total": 2631,
+  "total": 2632,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-11-20T22:12:06.195Z"
+  "downloadedAt": "2026-11-24T02:06:11.845Z"
 }
