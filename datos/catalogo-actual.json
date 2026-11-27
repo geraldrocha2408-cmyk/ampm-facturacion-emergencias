@@ -262,7 +262,7 @@
       "7411600100091",
       "Agua Alpina 1 lt",
       "Agua",
-      0.9
+      0.99
     ],
     [
       "7411600100107",
@@ -653,6 +653,12 @@
       "Audifonos Inalambricos AIRPRO",
       "Tecnologia",
       29.3
+    ],
+    [
+      "7410063040340",
+      "Auriculares BT Inalambricos Ne",
+      "Tecnologia",
+      23.7
     ],
     [
       "803275305005",
@@ -4405,6 +4411,12 @@
       12.5
     ],
     [
+      "7411000702659",
+      "Extra Lata 355 ml",
+      "Cervezas Nacionales",
+      1.65
+    ],
+    [
       "7411000702680",
       "Extra Lata 473 ml",
       "Cervezas Nacionales",
@@ -5284,7 +5296,7 @@
       "7611600100015",
       "Garrafon Alpina 5 Gal",
       "Agua",
-      3.8
+      4.8
     ],
     [
       "036731002488",
@@ -7006,13 +7018,13 @@
       "040000514480",
       "M&M LECHE CHOCO 47.9G",
       "Chocolates",
-      2.1
+      2.9
     ],
     [
       "040000514510",
       "M&M MANI BOLSA 49.3G",
       "Chocolates",
-      2.1
+      2.2
     ],
     [
       "040000555391",
@@ -7672,7 +7684,7 @@
       "040000602040",
       "MILKY WAY BARRA 52.2G",
       "Chocolates",
-      1.6
+      2.2
     ],
     [
       "03456217",
@@ -9028,7 +9040,7 @@
       "706460249484",
       "Pedigree Raza Pequena Res en F",
       "Alimento p/ Animales",
-      1.45
+      1.6
     ],
     [
       "706460013719",
@@ -9641,6 +9653,12 @@
       "Pila Alcalina AAA Rayovac Blis",
       "Pilas/Baterias",
       1.99
+    ],
+    [
+      "801473000586",
+      "Pillow Talk 40K Black Cherry",
+      "Vapes",
+      30
     ],
     [
       "801473000500",
@@ -12322,7 +12340,7 @@
       "7411000225059",
       "Salsa Inglesa Mc Cormick 148 m",
       "Aderezos",
-      1.75
+      1.8
     ],
     [
       "01389900",
@@ -12334,7 +12352,7 @@
       "7411000227053",
       "Salsa Picante Jalisco 148 Ml",
       "Salsa Picantes",
-      2.05
+      2.15
     ],
     [
       "750894680368",
@@ -12772,7 +12790,7 @@
       "022000018465",
       "Skittles Original 61.5 Onz",
       "Pastillas de Dulce",
-      2.1
+      2.2
     ],
     [
       "686464100618",
@@ -12946,7 +12964,7 @@
       "040000514251",
       "SNICKERS BARRA 52.7G",
       "Chocolates",
-      2.1
+      2.2
     ],
     [
       "040000560470",
@@ -13198,7 +13216,7 @@
       "722776000175",
       "Splenda 25 Sobres",
       "Azucar Dietetico",
-      3.35
+      3.7
     ],
     [
       "7441029522303",
@@ -14278,7 +14296,7 @@
       "040000514206",
       "TWIX BARRA 50.7G",
       "Chocolates",
-      2.1
+      2.2
     ],
     [
       "7501109913152",
@@ -15799,8 +15817,8 @@
       0.8
     ]
   ],
-  "total": 2632,
+  "total": 2635,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-11-24T02:06:11.845Z"
+  "downloadedAt": "2026-11-27T23:20:34.259Z"
 }
