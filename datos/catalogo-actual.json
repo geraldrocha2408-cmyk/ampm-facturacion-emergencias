@@ -499,6 +499,12 @@
       2.48
     ],
     [
+      "613008715267",
+      "Arizona Green Tea 22 Oz Lata",
+      "Jugos",
+      2.8
+    ],
+    [
       "613008758868",
       "Arizona Kiwi Fresa 591ml Botel",
       "Jugos",
@@ -4951,6 +4957,12 @@
       28
     ],
     [
+      "6941821741694",
+      "Fume Pro 30K Clear",
+      "Vapes",
+      21
+    ],
+    [
       "6941821735549",
       "Fume Pro 30K Lush Ice",
       "Vapes",
@@ -5260,7 +5272,7 @@
       "7401000702049",
       "Gallo de vidrio x6",
       "Cervezas Importadas",
-      7.85
+      8.55
     ],
     [
       "7401000702414",
@@ -5272,7 +5284,7 @@
       "7401000711461",
       "Gallo Lata x6",
       "Cervezas Importadas",
-      7.5
+      8.4
     ],
     [
       "7401000702421",
@@ -6244,7 +6256,7 @@
       "7401000707334",
       "Jugo de la Granja Naranja 1 2",
       "Jugos",
-      3.85
+      4.05
     ],
     [
       "7411001804086",
@@ -11722,7 +11734,7 @@
       "7401000707723",
       "Raptor 600 ml",
       "Bebida Energizante",
-      1.45
+      1.6
     ],
     [
       "7406189003741",
@@ -15817,8 +15829,8 @@
       0.8
     ]
   ],
-  "total": 2635,
+  "total": 2637,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-12-01T05:39:15.859Z"
+  "downloadedAt": "2026-12-04T22:25:35.976Z"
 }
