@@ -4921,6 +4921,12 @@
       0
     ],
     [
+      "AMPMFSI0122",
+      "FSI Sopa Cantonesa Camaron 75g",
+      "sopas instantaneas",
+      0
+    ],
+    [
       "AMPMFSI0123",
       "FSI Sopa Cantonesa Pollo 75g",
       "sopas instantaneas",
@@ -9871,6 +9877,18 @@
       1.25
     ],
     [
+      "7441005713749",
+      "Platano Verde Limon 70.9 gramo",
+      "Boquitas",
+      1.25
+    ],
+    [
+      "7441005713763",
+      "Platano Verde Sal 70.9 gramos",
+      "Boquitas",
+      1.25
+    ],
+    [
       "7468572210778",
       "PLATO TERMICO 5.5 LISO",
       "Desechables",
@@ -9953,6 +9971,12 @@
       "Powerade Naranja 500ml",
       "Bebida Isotonica",
       0.85
+    ],
+    [
+      "7410063040739",
+      "PowerBank Para Celular Tipo-C",
+      "Tecnologia",
+      23.5
     ],
     [
       "7441163407900",
@@ -15829,8 +15853,8 @@
       0.8
     ]
   ],
-  "total": 2637,
+  "total": 2641,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-12-04T22:25:35.976Z"
+  "downloadedAt": "2026-12-08T04:11:30.203Z"
 }
