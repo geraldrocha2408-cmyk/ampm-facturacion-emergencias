@@ -511,6 +511,12 @@
       2.48
     ],
     [
+      "613008735432",
+      "Arizona Kiwi Strawberry 22 Oz",
+      "Jugos",
+      2.8
+    ],
+    [
       "613008769161",
       "Arizona Kiwi Strawberry 22 Oz.",
       "Jugos",
@@ -1684,13 +1690,13 @@
       "7413180900153",
       "Cascada Jugo Naranja 12 oz.",
       "Jugos",
-      0.4
+      0.5
     ],
     [
       "7413180900184",
       "Cascada Jugo Naranja 1litro",
       "Jugos",
-      0.75
+      0.9
     ],
     [
       "760573090296",
@@ -2056,7 +2062,7 @@
       "757528040499",
       "Chips Jalapeno 170 grs",
       "Boquitas",
-      3.8
+      4.2
     ],
     [
       "757528040475",
@@ -2290,7 +2296,7 @@
       "7804320569307",
       "Clos de Pirque Tint0 1lt",
       "Vinos y Champagne",
-      7.5
+      9.1
     ],
     [
       "7441163416872",
@@ -4798,7 +4804,7 @@
       "7804320706009",
       "Frontera Merlot Tinto 750ml",
       "Vinos y Champagne",
-      9.5
+      11.55
     ],
     [
       "7804320519357",
@@ -7744,7 +7750,7 @@
       "7441029517149",
       "Mini Barritas Fresa 104g",
       "Galletas",
-      0.99
+      1.15
     ],
     [
       "7441029522754",
@@ -8698,7 +8704,7 @@
       "7441029500325",
       "Pan Integral 530gr",
       "Pan Empacado",
-      2.9
+      3.2
     ],
     [
       "AMPM000027",
@@ -10066,7 +10072,7 @@
       "7441029506181",
       "Principe Choco Blanco 1p 85 gr",
       "Galletas",
-      1.1
+      1.25
     ],
     [
       "7441029504613",
@@ -13264,7 +13270,7 @@
       "74001200",
       "Sponch Fresa 1p 90 grs",
       "Galletas",
-      1.1
+      1.25
     ],
     [
       "7441029516951",
@@ -13336,13 +13342,13 @@
       "74000661",
       "Submarinos Fresa 1p 64 grs",
       "Pudines",
-      1.15
+      1.25
     ],
     [
       "74000654",
       "Submarinos Vainilla 1p 64 grs",
       "Pudines",
-      1.15
+      1.25
     ],
     [
       "7412700500323",
@@ -14794,7 +14800,7 @@
       "7804320559001",
       "Vino Frontera Cabernet Sauvign",
       "Vinos y Champagne",
-      9.5
+      11.55
     ],
     [
       "7804320642277",
@@ -14812,7 +14818,7 @@
       "7804320556000",
       "Vino Frontera Sauvignon Blanco",
       "Vinos y Champagne",
-      9.5
+      11.2
     ],
     [
       "7791203001231",
@@ -15853,8 +15859,8 @@
       0.8
     ]
   ],
-  "total": 2641,
+  "total": 2642,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-12-08T04:11:30.203Z"
+  "downloadedAt": "2026-12-12T07:33:56.787Z"
 }
