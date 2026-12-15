@@ -112,7 +112,7 @@
       "7312040017010",
       "Absolut Reg 750 Ml",
       "Vodka",
-      24.4
+      28.95
     ],
     [
       "835229000711",
@@ -832,7 +832,7 @@
       "085000016688",
       "Barefoot Moscato 750 Ml",
       "Vinos y Champagne",
-      14.4
+      16.95
     ],
     [
       "085000017074",
@@ -1252,7 +1252,7 @@
       "50196388",
       "Buchanans 12 Anos 750",
       "Whisky",
-      70.75
+      70.9
     ],
     [
       "AMPM000041",
@@ -1786,7 +1786,7 @@
       "7804320746555",
       "Casillero Red Blend 750 ml",
       "Vinos y Champagne",
-      17.75
+      21.4
     ],
     [
       "7414400000141",
@@ -2086,7 +2086,7 @@
       "080432400395",
       "Chivas Regal 750 Ml",
       "Whisky",
-      62.95
+      68
     ],
     [
       "7702007067422",
@@ -2146,13 +2146,13 @@
       "78909434",
       "CHOCOLATE FERRERO ROCHER T3 37",
       "Chocolates",
-      3.6
+      3.85
     ],
     [
       "8000500126936",
       "CHOCOLATE FERRERO ROCHER T4 50",
       "Chocolates",
-      5.2
+      5.4
     ],
     [
       "034000239009",
@@ -2284,7 +2284,7 @@
       "7804320568300",
       "Clos de Pirque Blanco 1lt",
       "Vinos y Champagne",
-      7.5
+      8.95
     ],
     [
       "7804320129914",
@@ -3964,7 +3964,7 @@
       "041116206252",
       "DULCE RING POP 14G",
       "Dulces paletas",
-      0.7
+      0.8
     ],
     [
       "80883531",
@@ -4810,13 +4810,13 @@
       "7804320519357",
       "Frontera Moscato Blanco 750ml",
       "Vinos y Champagne",
-      9.5
+      11.5
     ],
     [
       "7804320483115",
       "Frontera Rose 750 Ml",
       "Vinos y Champagne",
-      9.5
+      11.5
     ],
     [
       "689585635298",
@@ -7720,7 +7720,7 @@
       "034100175054",
       "Miller Genuine Vidrio x6",
       "Cervezas Importadas",
-      13
+      13.05
     ],
     [
       "641194013003",
@@ -12238,7 +12238,7 @@
       "026964823967",
       "Ron Flor de Cana Centenario 12",
       "Ron",
-      35.5
+      35.95
     ],
     [
       "AMPMPR00003",
@@ -12340,7 +12340,7 @@
       "7501019035814",
       "Saba Buenas Noches 6und",
       "Proteccion Sanitaria",
-      1.99
+      2.15
     ],
     [
       "7441057267085",
@@ -12880,7 +12880,7 @@
       "764009002327",
       "Smirnoff Ice Black Lata 350 M",
       "Ready to Drink",
-      1.95
+      2
     ],
     [
       "764009791818",
@@ -12922,7 +12922,7 @@
       "764009014757",
       "Smirnoff Ice Raspberry Vidrio",
       "Ready to Drink",
-      2.15
+      2.2
     ],
     [
       "764009800312",
@@ -14752,13 +14752,13 @@
       "7804320303178",
       "Vino Casillero Cabernet Sauvig",
       "Vinos y Champagne",
-      17.75
+      21.4
     ],
     [
       "7804320087016",
       "Vino Casillero Carmenere Tinto",
       "Vinos y Champagne",
-      17.75
+      21.4
     ],
     [
       "7804320760117",
@@ -14776,7 +14776,7 @@
       "7804320256900",
       "Vino Casillero Chardonnay Blan",
       "Vinos y Champagne",
-      17.75
+      21.4
     ],
     [
       "7804320760148",
@@ -14806,7 +14806,7 @@
       "7804320642277",
       "Vino Frontera Chardonnay Blanc",
       "Vinos y Champagne",
-      9.5
+      11.5
     ],
     [
       "7798039596528",
@@ -14818,7 +14818,7 @@
       "7804320556000",
       "Vino Frontera Sauvignon Blanco",
       "Vinos y Champagne",
-      11.2
+      11.45
     ],
     [
       "7791203001231",
@@ -15862,5 +15862,5 @@
   "total": 2642,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-12-12T07:33:56.787Z"
+  "downloadedAt": "2026-12-15T11:57:32.493Z"
 }
