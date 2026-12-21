@@ -1,12 +1,12 @@
 {
-  "downloadedAt": "2026-12-18T19:38:12.420Z",
-  "verifiedAt": "2026-12-18T19:38:12.691Z",
-  "products": 2642,
+  "downloadedAt": "2026-12-21T22:28:14.185Z",
+  "verifiedAt": "2026-12-21T22:28:14.764Z",
+  "products": 2643,
   "withoutPrice": 23,
   "priceColumn": "PriceC",
   "currency": "USD",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "sha256": "9508a98c4b0a9408cf0dcdfaadeeb56fc2b8f03ceba5e69a64f7331bd9c1ffa5",
-  "reportFile": "reportes/Precios-Productos-2026-12-18.csv",
+  "sha256": "13be04466115c20027e99f1a6cb47781933a2085476ea03c1f40063b4eda5cbc",
+  "reportFile": "reportes/Precios-Productos-2026-12-21.csv",
   "schedule": "Lunes y viernes, 09:00, America/Managua"
 }
