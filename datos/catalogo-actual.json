@@ -844,7 +844,7 @@
       "085000017074",
       "Barefoot Pinot Noir 750 Ml",
       "Vinos y Champagne",
-      14.4
+      16.95
     ],
     [
       "7702007086553",
@@ -1780,7 +1780,7 @@
       "7804320985633",
       "Casillero Merlot Tinto 750ml",
       "Vinos y Champagne",
-      17.75
+      21.4
     ],
     [
       "7804320510163",
@@ -11992,7 +11992,7 @@
       "78930841",
       "REXONA DEO ROL AP V8 30ML",
       "Desodorante",
-      1.5
+      2
     ],
     [
       "75076337",
@@ -12004,7 +12004,7 @@
       "75062798",
       "REXONA FW DEO STI AP TONO PERF",
       "Desodorante",
-      4.75
+      6.6
     ],
     [
       "7622210673688",
@@ -12209,6 +12209,12 @@
       "RON FDC CENTENARIO 18 375ml",
       "Ron",
       15.92
+    ],
+    [
+      "026964861082",
+      "Ron FDC Cristalino 375ml",
+      "Ron",
+      11.85
     ],
     [
       "026964861075",
@@ -15865,8 +15871,8 @@
       0.8
     ]
   ],
-  "total": 2643,
+  "total": 2644,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-12-21T22:28:14.185Z"
+  "downloadedAt": "2026-12-25T20:28:56.162Z"
 }
