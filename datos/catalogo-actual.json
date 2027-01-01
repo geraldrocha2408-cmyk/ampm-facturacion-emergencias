@@ -6067,12 +6067,6 @@
       7.4
     ],
     [
-      "7702031291565",
-      "J Baby Shampoo Original Nuevo",
-      "Cuidado del Bebe",
-      6.5
-    ],
-    [
       "7410062018067",
       "Jab Liq Antibacterial SAVON Fr",
       "Jabon de Tocador",
@@ -8267,6 +8261,12 @@
       "Norton Reserva Malbec 750ml",
       "Vinos y Champagne",
       27.5
+    ],
+    [
+      "7501088210495",
+      "Nucita Confites Display X12",
+      "Chocolates",
+      4.66
     ],
     [
       "75045739",
@@ -12793,6 +12793,12 @@
       10.66
     ],
     [
+      "7702031291565",
+      "Shampoo Original Johnson´s B 2",
+      "Cuidado del Bebe",
+      7.25
+    ],
+    [
       "686464615006",
       "Shark Bite",
       "Pastillas de Dulce",
@@ -15352,7 +15358,7 @@
       "706460000658",
       "Wishkas Pollo en Filetes Adult",
       "Alimento p/ Animales",
-      1.25
+      2.1
     ],
     [
       "706460000689",
@@ -15722,13 +15728,13 @@
     ],
     [
       "750894607181",
-      "Zambos Platano Madurito 140 gr",
+      "Zambos Platano Madurito 130 gr",
       "Boquitas",
       2.1
     ],
     [
       "750894600267",
-      "Zambos Platano Picosita 140 gr",
+      "Zambos Platano Picosita 130 gr",
       "Boquitas",
       2.1
     ],
@@ -15746,13 +15752,13 @@
     ],
     [
       "750894602780",
-      "Zambos Platanos Originales 140",
+      "Zambos Platanos Originales 130",
       "Boquitas",
       2.1
     ],
     [
       "750894613427",
-      "Zambos Tajin 140gr",
+      "Zambos Tajín 130 gr",
       "Boquitas",
       2.05
     ],
@@ -15871,8 +15877,8 @@
       0.8
     ]
   ],
-  "total": 2644,
+  "total": 2645,
   "name": "Precios Productos",
   "reportId": "6A605160AF446BF48DD5CAB6278A1037",
-  "downloadedAt": "2026-12-29T00:08:34.856Z"
+  "downloadedAt": "2027-01-01T21:39:24.204Z"
 }
